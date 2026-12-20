@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "引用本书时请使用下列格式。"
+title: "画风图鉴：847 种画风的编年体教学与生图参考"
+abstract: >-
+  以画风流变为纲的编年体画风图册，十七组、847 条。每条含年代轴、起源、技法、故事、历史五段释文、
+  一幅 AI 生成示意图，以及可复用的英文提示词与出图参数；书末附总年表、画风名索引与年代—地域索引。
+  面向美术史教学、设计史课程与 AI 生图风格参考。
+authors:
+  - name: "本书编写组"
+version: "1.0"
+date-released: "2026-12-20"
+license: "CC-BY-NC-SA-4.0"
+type: book
+keywords:
+  - 美术史
+  - 设计史
+  - 画风
+  - 视觉风格
+  - AI 生图
+  - 提示词
+  - 图鉴
+identifiers:
+  - type: other
+    value: "画风图鉴-v1.0"
+    description: "版本标识"
+preferred-citation:
+  type: book
+  title: "画风图鉴：847 种画风的编年体教学与生图参考"
+  authors:
+    - name: "本书编写组"
+  year: 2026
+  version: "1.0"
+  publisher:
+    name: "开源发布（自出版）"
+  notes: "中文；A4；十七组 847 条；PDF 与 EPUB 并行发布"

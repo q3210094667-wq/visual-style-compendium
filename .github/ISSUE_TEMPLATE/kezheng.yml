@@ -1,0 +1,88 @@
+name: 勘误 / Errata
+description: 报告书中的事实性错误（年代、人名、作品名、术语、图版不符）。请一条只报一类问题。
+title: "[勘误] #编号 简述"
+labels: ["errata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请确认：**有可核依据**（纸本页码或机构页面链接）。仅凭印象的改动不会被采纳。
+        图版问题请在「出错位置」选「图版」，并说明是构图不符、载体错误还是文字乱码。
+
+  - type: input
+    id: entry
+    attributes:
+      label: 条目编号 / Entry
+      description: 例如 #0432，或写组别 + 中文名（如「第三组 巴洛克」）
+      placeholder: "#0432"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: location
+    attributes:
+      label: 出错位置 / Location
+      options:
+        - 释文·起源 Origins
+        - 释文·技法 Technique
+        - 释文·故事 Story
+        - 释文·历史 History
+        - 年代轴 Timeline
+        - 参见 Cross-reference
+        - 图版 Plate
+        - 图注 Caption
+        - 索引 Index
+        - 年表 Chronology
+        - 参考文献 Bibliography
+        - 其他 Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: 原文 / Current text
+      description: 摘录书中现在的表述，便于定位
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed
+    attributes:
+      label: 建议改为 / Proposed text
+      description: 你判断正确的表述
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: 依据 / Source
+      description: 至少一条。纸本写作者、书名、版次、页码；网络给机构页面链接
+      placeholder: |
+        例：Gombrich, The Story of Art, 16th ed., p. 312.
+        例：https://www.metmuseum.org/art/collection/search/xxxx
+    validations:
+      required: true
+
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: 存疑程度 / Confidence
+      options:
+        - 确定 Certain
+        - 学界有争议 Contested
+        - 只是怀疑 Suspected
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 版本与页码 / Edition and page
+      description: 你核对的版本（PDF / EPUB / 印刷）与该问题所在页码
+      placeholder: "v1.0 PDF, p. 214"
+    validations:
+      required: false

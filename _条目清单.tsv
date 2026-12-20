@@ -1,0 +1,847 @@
+001	史前与古代	旧石器洞穴壁画	Upper Paleolithic cave painting
+002	史前与古代	拉斯科式	Lascaux style
+003	史前与古代	阿尔塔米拉式	Altamira bison style
+004	史前与古代	肖维式	Chauvet style
+005	史前与古代	新石器岩刻	Neolithic petroglyph
+006	史前与古代	巨石阵几何纹	Megalithic geometric carving
+007	史前与古代	布须曼岩画	San rock art
+008	史前与古代	澳洲原住民点画	Australian Aboriginal dot painting
+009	史前与古代	澳洲 X 光画	Aboriginal X-ray style
+010	史前与古代	北美印第安 pictograph	Native American pictograph
+011	史前与古代	纳斯卡地画	Nazca lines
+012	史前与古代	古埃及壁画	Ancient Egyptian tomb painting
+013	史前与古代	阿马尔那风格	Amarna style
+014	史前与古代	法尤姆木乃伊肖像	Fayum mummy portrait
+015	史前与古代	美索不达米亚浮雕	Mesopotamian relief
+016	史前与古代	亚述浮雕	Assyrian relief
+017	史前与古代	克里特米诺斯壁画	Minoan fresco
+018	史前与古代	迈锡尼壁画	Mycenaean fresco
+019	史前与古代	古希腊黑绘陶	Black-figure pottery
+020	史前与古代	古希腊红绘陶	Red-figure pottery
+021	史前与古代	古希腊白底彩绘	White-ground lekythos
+022	史前与古代	希腊化雕塑风	Hellenistic sculpture style
+023	史前与古代	伊特鲁里亚壁画	Etruscan fresco
+024	史前与古代	古罗马壁画	Roman fresco
+025	史前与古代	庞贝四种风格	Pompeian four styles
+026	史前与古代	罗马镶嵌画	Roman mosaic
+027	史前与古代	拜占庭镶嵌画	Byzantine mosaic
+028	史前与古代	科普特织物纹样	Coptic textile pattern
+029	史前与古代	凯尔特结纹	Celtic knotwork
+030	史前与古代	维京装饰纹	Viking interlace
+031	史前与古代	盎格鲁-撒克逊手抄本	Anglo-Saxon illumination
+032	史前与古代	加洛林手抄本	Carolingian illumination
+033	史前与古代	奥托手抄本	Ottonian illumination
+034	中世纪至 18 世纪欧洲	早期基督教艺术	Early Christian art
+035	中世纪至 18 世纪欧洲	罗马式壁画	Romanesque mural
+036	中世纪至 18 世纪欧洲	罗马式雕塑	Romanesque sculpture
+037	中世纪至 18 世纪欧洲	哥特式建筑装饰	Gothic architectural ornament
+038	中世纪至 18 世纪欧洲	国际哥特	International Gothic
+039	中世纪至 18 世纪欧洲	锡耶纳画派	Sienese school
+040	中世纪至 18 世纪欧洲	佛罗伦萨画派	Florentine school
+041	中世纪至 18 世纪欧洲	早期尼德兰	Early Netherlandish
+042	中世纪至 18 世纪欧洲	北方文艺复兴	Northern Renaissance
+043	中世纪至 18 世纪欧洲	威尼斯画派	Venetian school
+044	中世纪至 18 世纪欧洲	风格主义	Mannerism
+045	中世纪至 18 世纪欧洲	西班牙黄金时代	Spanish Golden Age
+046	中世纪至 18 世纪欧洲	荷兰黄金时代	Dutch Golden Age
+047	中世纪至 18 世纪欧洲	弗兰德斯巴洛克	Flemish Baroque
+048	中世纪至 18 世纪欧洲	意大利巴洛克	Italian Baroque
+049	中世纪至 18 世纪欧洲	卡拉瓦乔主义	Caravaggisti
+050	中世纪至 18 世纪欧洲	博洛尼亚学院派	Bolognese academicism
+051	中世纪至 18 世纪欧洲	洛可可	Rococo
+052	中世纪至 18 世纪欧洲	新古典主义	Neoclassicism
+053	中世纪至 18 世纪欧洲	浪漫主义	Romanticism
+054	中世纪至 18 世纪欧洲	拿撒勒派	Nazarene movement
+055	中世纪至 18 世纪欧洲	拉斐尔前派	Pre-Raphaelite Brotherhood
+056	中世纪至 18 世纪欧洲	维多利亚叙事画	Victorian narrative painting
+057	中世纪至 18 世纪欧洲	东方主义绘画	Orientalism
+058	中世纪至 18 世纪欧洲	荷兰小画派	Dutch genre painting
+059	中世纪至 18 世纪欧洲	西班牙静物 bodegón	Bodegón
+060	中世纪至 18 世纪欧洲	虚空派	Vanitas
+061	中世纪至 18 世纪欧洲	错视画 trompe-l'œil	Trompe-l'œil
+062	中世纪至 18 世纪欧洲	天顶画	Ceiling fresco
+063	中世纪至 18 世纪欧洲	丘里格拉式	Churrigueresque
+064	19 世纪	学院派	Academic art
+065	19 世纪	德国浪漫主义	German Romanticism
+066	19 世纪	哈德逊河画派	Hudson River School
+067	19 世纪	光辉主义	Luminism
+068	19 世纪	白山人画派	White Mountain art
+069	19 世纪	诺里奇画派	Norwich School
+070	19 世纪	巴比松画派	Barbizon school
+071	19 世纪	美国巴比松	American Barbizon school
+072	19 世纪	写实主义	Realism
+073	19 世纪	社会写实	Social realism
+074	19 世纪	巡回展览画派	Peredvizhniki
+075	19 世纪	斑痕画派	Macchiaioli
+076	19 世纪	印象派	Impressionism
+077	19 世纪	美国印象派	American Impressionism
+078	19 世纪	阿姆斯特丹印象派	Amsterdam Impressionism
+079	19 世纪	新印象派	Neo-Impressionism
+080	19 世纪	点彩派	Pointillism
+081	19 世纪	分割主义	Divisionism
+082	19 世纪	综合主义	Synthetism
+083	19 世纪	景泰蓝主义	Cloisonnism
+084	19 世纪	阿旺桥派	Pont-Aven School
+085	19 世纪	纳比派	Les Nabis
+086	19 世纪	象征主义	Symbolism
+087	19 世纪	维也纳分离派	Vienna Secession
+088	19 世纪	慕尼黑分离派	Munich Secession
+089	19 世纪	柏林分离派	Berlin Secession
+090	19 世纪	青年风格	Jugendstil
+091	19 世纪	艺术与工艺运动	Arts and Crafts movement
+092	19 世纪	唯美主义	Aesthetic movement
+093	19 世纪	工艺美术书籍插图	Arts and Crafts book illustration
+094	19 世纪	俄罗斯巡回画派	Russian Wanderers
+095	19 世纪	艺术世界	Mir iskusstva
+096	19 世纪	火山画派	Volcano School
+097	19 世纪	里昂画派	Lyon School
+098	19 世纪	杜塞尔多夫画派	Düsseldorf school
+099	19 世纪	慕尼黑画派	Munich school
+100	19 世纪	马基亚伊奥利后续	Post-Macchiaioli
+101	19 世纪	色调主义	Tonalism
+102	19 世纪	摄影分离派	Photo-Secession
+103	19 世纪	画意摄影	Pictorialism
+104	现代主义 1900–1945	野兽派	Fauvism
+105	现代主义 1900–1945	桥社	Die Brücke
+106	现代主义 1900–1945	青骑士	Der Blaue Reiter
+107	现代主义 1900–1945	新艺术运动	Art Nouveau
+108	现代主义 1900–1945	维也纳工坊	Wiener Werkstätte
+109	现代主义 1900–1945	德国制造联盟	Deutscher Werkbund
+110	现代主义 1900–1945	立体主义	Cubism
+111	现代主义 1900–1945	分析立体主义	Analytic Cubism
+112	现代主义 1900–1945	综合立体主义	Synthetic Cubism
+113	现代主义 1900–1945	奥费主义	Orphism
+114	现代主义 1900–1945	未来主义	Futurism
+115	现代主义 1900–1945	俄国未来主义	Russian Futurism
+116	现代主义 1900–1945	光线主义	Rayonism
+117	现代主义 1900–1945	至上主义	Suprematism
+118	现代主义 1900–1945	构成主义	Constructivism
+119	现代主义 1900–1945	生产主义	Productivism
+120	现代主义 1900–1945	风格派	De Stijl
+121	现代主义 1900–1945	新造型主义	Neoplasticism
+122	现代主义 1900–1945	包豪斯	Bauhaus
+123	现代主义 1900–1945	纯粹主义	Purism
+124	现代主义 1900–1945	同步主义	Synchromism
+125	现代主义 1900–1945	黄金分割派	Section d'Or
+126	现代主义 1900–1945	漩涡主义	Vorticism
+127	现代主义 1900–1945	达达	Dada
+128	现代主义 1900–1945	苏黎世达达	Zurich Dada
+129	现代主义 1900–1945	柏林达达	Berlin Dada
+130	现代主义 1900–1945	照相蒙太奇	Photomontage
+131	现代主义 1900–1945	拼贴	Collage
+132	现代主义 1900–1945	超现实主义	Surrealism
+133	现代主义 1900–1945	绝对超现实	Absolute Surrealism
+134	现代主义 1900–1945	形而上绘画	Pittura Metafisica
+135	现代主义 1900–1945	魔幻现实主义	Magic Realism
+136	现代主义 1900–1945	新客观主义	Neue Sachlichkeit
+137	现代主义 1900–1945	新浪漫主义	Neo-romanticism
+138	现代主义 1900–1945	巴黎画派	École de Paris
+139	现代主义 1900–1945	美国现代主义	American Modernism
+140	现代主义 1900–1945	精确主义	Precisionism
+141	现代主义 1900–1945	垃圾桶画派	Ashcan School
+142	现代主义 1900–1945	八人派	The Eight
+143	现代主义 1900–1945	十人派	The Ten
+144	现代主义 1900–1945	军械库展览风	Armory Show modernism
+145	现代主义 1900–1945	墨西哥壁画运动	Mexican Muralism
+146	现代主义 1900–1945	社会主义现实主义	Socialist Realism
+147	现代主义 1900–1945	新政艺术	WPA era art
+148	现代主义 1900–1945	美国情景绘画	American Scene painting
+149	现代主义 1900–1945	地域主义	Regionalism
+150	现代主义 1900–1945	七人画派	Group of Seven
+151	现代主义 1900–1945	白桦派	Shirakaba school
+152	现代主义 1900–1945	日本普罗美术	Japanese proletarian art
+153	现代主义 1900–1945	装饰艺术	Art Deco
+154	现代主义 1900–1945	流线型现代主义	Streamline Moderne
+155	现代主义 1900–1945	国际风格	International Style
+156	现代主义 1900–1945	荷兰表现主义	Dutch Expressionism
+157	现代主义 1900–1945	比利时表现主义	Flemish Expressionism
+158	战后 1945–1980	抽象表现主义	Abstract Expressionism
+159	战后 1945–1980	行动绘画	Action painting
+160	战后 1945–1980	色域绘画	Color field painting
+161	战后 1945–1980	后绘画性抽象	Post-painterly abstraction
+162	战后 1945–1980	硬边绘画	Hard-edge painting
+163	战后 1945–1980	抒情抽象	Lyrical abstraction
+164	战后 1945–1980	非形式艺术	Art Informel
+165	战后 1945–1980	斑渍主义	Tachisme
+166	战后 1945–1980	无定形艺术	Art Brut
+167	战后 1945–1980	原生艺术	Outsider art
+168	战后 1945–1980	新达达	Neo-Dada
+169	战后 1945–1980	波普艺术	Pop art
+170	战后 1945–1980	英国波普	British Pop
+171	战后 1945–1980	美国波普	American Pop
+172	战后 1945–1980	新波普	Neo-pop
+173	战后 1945–1980	欧普艺术	Op art
+174	战后 1945–1980	动态艺术	Kinetic art
+175	战后 1945–1980	光与空间艺术	Light and Space
+176	战后 1945–1980	极简主义	Minimalism
+177	战后 1945–1980	后极简主义	Post-minimalism
+178	战后 1945–1980	过程艺术	Process art
+179	战后 1945–1980	反形式	Anti-form
+180	战后 1945–1980	贫穷艺术	Arte Povera
+181	战后 1945–1980	新现实主义	Nouveau Réalisme
+182	战后 1945–1980	偶发艺术	Happening
+183	战后 1945–1980	激浪派	Fluxus
+184	战后 1945–1980	观念艺术	Conceptual art
+185	战后 1945–1980	大地艺术	Land art
+186	战后 1945–1980	环境艺术	Environmental art
+187	战后 1945–1980	公共艺术	Public art
+188	战后 1945–1980	装置艺术	Installation art
+189	战后 1945–1980	身体艺术	Body art
+190	战后 1945–1980	行为艺术	Performance art
+191	战后 1945–1980	影像艺术	Video art
+192	战后 1945–1980	邮件艺术	Mail art
+193	战后 1945–1980	控制论艺术	Cybernetic art
+194	战后 1945–1980	系统艺术	Systems art
+195	战后 1945–1980	照相写实主义	Photorealism
+196	战后 1945–1980	超写实主义	Hyperrealism
+197	战后 1945–1980	抽象幻觉主义	Abstract Illusionism
+198	战后 1945–1980	新表现主义	Neo-expressionism
+199	战后 1945–1980	德国新表现主义	Neue Wilden
+200	战后 1945–1980	意大利超前卫	Transavanguardia
+201	战后 1945–1980	法国自由具象	Figuration Libre
+202	战后 1945–1980	芝加哥意象派	Chicago Imagists
+203	战后 1945–1980	湾区具象	Bay Area Figuration
+204	战后 1945–1980	厨房水槽派	Kitchen Sink School
+205	战后 1945–1980	科布拉	CoBrA
+206	战后 1945–1980	眼镜蛇后续	Post-CoBrA
+207	战后 1945–1980	情书派	Lettrism
+208	战后 1945–1980	情境主义	Situationist International
+209	战后 1945–1980	空间主义	Spatialism
+210	战后 1945–1980	具体美术协会	Gutai
+211	战后 1945–1980	物派	Mono-ha
+212	战后 1945–1980	韩国单色画	Dansaekhwa
+213	战后 1945–1980	日本新达达	Japanese Neo-Dada
+214	战后 1945–1980	波普图形设计	Pop graphic design
+215	战后 1945–1980	瑞士国际主义平面	Swiss Style
+216	战后 1945–1980	波兰海报学派	Polish poster school
+217	战后 1945–1980	古巴革命海报	Cuban revolutionary poster
+218	当代 1980 至今	后现代主义	Postmodernism
+219	当代 1980 至今	历史主义建筑装饰	Historicist pastiche
+220	当代 1980 至今	媚俗	Kitsch
+221	当代 1980 至今	超级扁平	Superflat
+222	当代 1980 至今	关系美学	Relational art
+223	当代 1980 至今	介入艺术	Participatory art
+224	当代 1980 至今	社会参与式艺术	Social practice art
+225	当代 1980 至今	场域特定艺术	Site-specific art
+226	当代 1980 至今	研究与档案艺术	Research-based art
+227	当代 1980 至今	后网络艺术	Post-internet art
+228	当代 1980 至今	网络艺术	Net.art
+229	当代 1980 至今	数字艺术	Digital art
+230	当代 1980 至今	生成艺术	Generative art
+231	当代 1980 至今	算法艺术	Algorithmic art
+232	当代 1980 至今	参数化设计	Parametric design
+233	当代 1980 至今	数据可视化艺术	Data art
+234	当代 1980 至今	生物艺术	Bio art
+235	当代 1980 至今	VR 艺术	VR art
+236	当代 1980 至今	NFT 数字艺术	NFT art
+237	当代 1980 至今	街头艺术	Street art
+238	当代 1980 至今	涂鸦艺术	Graffiti art
+239	当代 1980 至今	野路子主义	Stuckism
+240	当代 1980 至今	低俗艺术	Lowbrow
+241	当代 1980 至今	流行超现实	Pop surrealism
+242	当代 1980 至今	大眼卡通	Big-eye cartoon
+243	当代 1980 至今	玩具艺术	Art toy
+244	当代 1980 至今	潮玩设计	Designer toy
+245	当代 1980 至今	矢量插画潮流	Vector illustration
+246	当代 1980 至今	扁平插画	Flat illustration
+247	当代 1980 至今	纹理渐变插画	Grain gradient illustration
+248	当代 1980 至今	手绘噪点插画	Hand-drawn noisy illustration
+249	当代 1980 至今	编辑插画	Editorial illustration
+250	当代 1980 至今	信息插画	Informational illustration
+251	当代 1980 至今	科学插画	Scientific illustration
+252	当代 1980 至今	医学插画	Medical illustration
+253	当代 1980 至今	植物插画	Botanical illustration
+254	当代 1980 至今	博物画	Natural history illustration
+255	当代 1980 至今	建筑表现图	Architectural rendering
+256	当代 1980 至今	室内效果图	Interior rendering
+257	当代 1980 至今	工业设计手绘	Industrial design sketch
+258	当代 1980 至今	汽车设计草图	Automotive design sketch
+259	当代 1980 至今	概念艺术	Concept art
+260	当代 1980 至今	场景概念	Environment concept art
+261	当代 1980 至今	角色概念	Character concept art
+262	当代 1980 至今	生物设计	Creature design
+263	当代 1980 至今	道具设计	Prop design
+264	当代 1980 至今	关键帧绘景	Keyframe painting
+265	当代 1980 至今	遮罩绘景	Matte painting
+266	当代 1980 至今	分镜脚本	Storyboard
+267	当代 1980 至今	动画分镜	Animatic
+268	当代 1980 至今	动态图形	Motion graphics
+269	当代 1980 至今	字体动态	Kinetic typography
+270	当代 1980 至今	投影映射	Projection mapping
+271	当代 1980 至今	沉浸式装置	Immersive installation
+272	中国	彩陶纹样	Yangshao painted pottery
+273	中国	青铜纹样	Bronze vessel ornament
+274	中国	饕餮纹	Taotie motif
+275	中国	汉画像石	Han stone relief
+276	中国	汉画像砖	Han pictorial brick
+277	中国	帛画	Silk banner painting
+278	中国	壁画墓室画	Tomb chamber mural
+279	中国	敦煌壁画	Dunhuang mural
+280	中国	克孜尔壁画	Kizil mural
+281	中国	永乐宫壁画	Yongle Palace mural
+282	中国	工笔重彩	Gongbi heavy color
+283	中国	白描	Baimiao line drawing
+284	中国	水墨写意	Xieyi ink painting
+285	中国	青绿山水	Blue-green landscape
+286	中国	金碧山水	Gold-and-blue landscape
+287	中国	界画	Jiehua ruled-line painting
+288	中国	没骨	Mogu boneless painting
+289	中国	院体画	Court painting
+290	中国	文人画	Literati painting
+291	中国	四王正统派	Four Wangs orthodoxy
+292	中国	扬州八怪	Eight Eccentrics of Yangzhou
+293	中国	海派	Shanghai School
+294	中国	岭南画派	Lingnan School
+295	中国	京津画派	Beijing-Tianjin School
+296	中国	长安画派	Chang'an School
+297	中国	新金陵画派	New Jinling School
+298	中国	木版年画	Woodblock New Year print
+299	中国	杨柳青年画	Yangliuqing print
+300	中国	桃花坞年画	Taohuawu print
+301	中国	绵竹年画	Mianzhu print
+302	中国	月份牌	Yuefenpai calendar poster
+303	中国	连环画	Lianhuanhua
+304	中国	宣传画	Chinese propaganda poster
+305	中国	农民画	Peasant painting
+306	中国	户县农民画	Huxian peasant painting
+307	中国	新年画运动	New Year picture movement
+308	中国	漆画	Lacquer painting
+309	中国	唐卡	Thangka
+310	中国	堆绣	Tibetan appliqué
+311	中国	剪纸	Paper cut
+312	中国	皮影	Shadow puppet
+313	中国	蓝印花布	Blue calico
+314	中国	蜡染	Batik
+315	中国	扎染	Tie-dye
+316	中国	刺绣	Embroidery
+317	中国	苏绣	Suzhou embroidery
+318	中国	蜀绣	Sichuan embroidery
+319	中国	景泰蓝	Cloisonné
+320	中国	瓷器青花	Blue-and-white porcelain
+321	中国	粉彩	Famille rose
+322	中国	珐琅彩	Enamel ware
+323	中国	竹刻	Bamboo carving
+324	中国	木雕花板	Carved wooden panel
+325	中国	砖雕	Brick carving
+326	中国	石窟造像	Grotto sculpture
+327	中国	水墨动画	Ink-wash animation
+328	中国	中国学派动画	Chinese school animation
+329	中国	国潮插画	Guochao illustration
+330	中国	新中式视觉	New Chinese style visual
+331	中国	港式武侠漫画	HK martial arts comic
+332	中国	港片霓虹	HK neon noir
+333	中国	台湾乡土绘画	Taiwanese nativist painting
+334	日本	大和绘	Yamato-e
+335	日本	绘卷物	Emakimono
+336	日本	浮世绘	Ukiyo-e
+337	日本	锦绘	Nishiki-e
+338	日本	役者绘	Yakusha-e
+339	日本	美人画	Bijinga
+340	日本	名所绘	Meisho-e
+341	日本	武者绘	Musha-e
+342	日本	春画	Shunga
+343	日本	琳派	Rinpa
+344	日本	狩野派	Kanō school
+345	日本	土佐派	Tosa school
+346	日本	圆山四条派	Maruyama-Shijō
+347	日本	南画	Nanga
+348	日本	日本画	Nihonga
+349	日本	新版画	Shin-hanga
+350	日本	创作版画	Sōsaku-hanga
+351	日本	大正浪漫	Taishō Roman
+352	日本	昭和摩登	Shōwa modern
+353	日本	昭和怀旧插画	Shōwa retro illustration
+354	日本	漫画少年风	Shōnen manga classic
+355	日本	剧画	Gekiga
+356	日本	少女漫画花之组	Year 24 group shōjo
+357	日本	70 年代少女漫画	70s shōjo manga
+358	日本	赛璐璐动画	Cel-shaded anime
+359	日本	OVA 时代	OVA era anime
+360	日本	吉卜力风	Ghibli style
+361	日本	新海诚式	Shinkai style
+362	日本	京都动画风	Kyoto Animation style
+363	日本	机甲动画	Mecha anime
+364	日本	特摄	Tokusatsu
+365	日本	怪兽绘	Kaiju illustration
+366	日本	Pixel 同人	Japanese pixel art
+367	日本	轻小说插画	Light novel illustration
+368	日本	抽卡立绘	Gacha illustration
+369	日本	VTuber 立绘	VTuber character sheet
+370	日本	同人志封面	Doujinshi cover
+371	日本	漫画封面构成	Manga cover design
+372	日本	四格漫画	Yonkoma
+373	日本	恐怖漫画	Horror manga
+374	日本	治愈系插画	Iyashikei illustration
+375	日本	和风图案	Wagara pattern
+376	日本	侘寂美学	Wabi-sabi
+377	日本	浮世绘再设计	Ukiyo-e remix
+378	日本	日本极简	Japanese minimal
+379	亚洲其他、中东、非洲、拉美、大洋洲	朝鲜民画	Minhwa
+380	亚洲其他、中东、非洲、拉美、大洋洲	高丽青瓷纹	Goryeo celadon
+381	亚洲其他、中东、非洲、拉美、大洋洲	朝鲜白瓷	Joseon white porcelain
+382	亚洲其他、中东、非洲、拉美、大洋洲	韩漫 webtoon	Webtoon
+383	亚洲其他、中东、非洲、拉美、大洋洲	泰国寺院壁画	Thai temple mural
+384	亚洲其他、中东、非洲、拉美、大洋洲	泰国孔剧面具	Khon mask
+385	亚洲其他、中东、非洲、拉美、大洋洲	缅甸壁画	Burmese mural
+386	亚洲其他、中东、非洲、拉美、大洋洲	柬埔寨吴哥浮雕	Angkor relief
+387	亚洲其他、中东、非洲、拉美、大洋洲	越南漆画	Vietnamese lacquer
+388	亚洲其他、中东、非洲、拉美、大洋洲	越南东湖年画	Đông Hồ print
+389	亚洲其他、中东、非洲、拉美、大洋洲	印尼皮影	Wayang kulit
+390	亚洲其他、中东、非洲、拉美、大洋洲	印尼巴迪克	Batik
+391	亚洲其他、中东、非洲、拉美、大洋洲	印尼哇扬风格插画	Wayang-style illustration
+392	亚洲其他、中东、非洲、拉美、大洋洲	菲律宾箱柜画	Philippine letras y figuras
+393	亚洲其他、中东、非洲、拉美、大洋洲	马来宋吉绸	Songket
+394	亚洲其他、中东、非洲、拉美、大洋洲	印度细密画	Indian miniature
+395	亚洲其他、中东、非洲、拉美、大洋洲	莫卧儿细密画	Mughal miniature
+396	亚洲其他、中东、非洲、拉美、大洋洲	拉杰普特细密画	Rajput painting
+397	亚洲其他、中东、非洲、拉美、大洋洲	波斯细密画	Persian miniature
+398	亚洲其他、中东、非洲、拉美、大洋洲	波斯花园地毯	Persian garden carpet
+399	亚洲其他、中东、非洲、拉美、大洋洲	奥斯曼细密画	Ottoman miniature
+400	亚洲其他、中东、非洲、拉美、大洋洲	土耳其瓷砖	İznik tile
+401	亚洲其他、中东、非洲、拉美、大洋洲	伊斯兰几何纹	Islamic geometric pattern
+402	亚洲其他、中东、非洲、拉美、大洋洲	阿拉伯书法艺术	Arabic calligraphy art
+403	亚洲其他、中东、非洲、拉美、大洋洲	胡鲁菲亚	Hurufiyya
+404	亚洲其他、中东、非洲、拉美、大洋洲	摩洛哥 zellige	Zellige
+405	亚洲其他、中东、非洲、拉美、大洋洲	北非马格里布纹样	Maghreb pattern
+406	亚洲其他、中东、非洲、拉美、大洋洲	埃塞俄比亚手抄本	Ethiopian manuscript
+407	亚洲其他、中东、非洲、拉美、大洋洲	马孔德雕塑	Makonde sculpture
+408	亚洲其他、中东、非洲、拉美、大洋洲	诺克陶塑	Nok terracotta
+409	亚洲其他、中东、非洲、拉美、大洋洲	贝宁青铜	Benin bronze
+410	亚洲其他、中东、非洲、拉美、大洋洲	阿散蒂金饰	Asante goldwork
+411	亚洲其他、中东、非洲、拉美、大洋洲	科萨串珠	Xhosa beadwork
+412	亚洲其他、中东、非洲、拉美、大洋洲	恩德贝莱壁绘	Ndebele wall painting
+413	亚洲其他、中东、非洲、拉美、大洋洲	印度米提拉画	Madhubani
+414	亚洲其他、中东、非洲、拉美、大洋洲	印度瓦尔利画	Warli
+415	亚洲其他、中东、非洲、拉美、大洋洲	印度帕塔奇特拉	Pattachitra
+416	亚洲其他、中东、非洲、拉美、大洋洲	印度卡拉姆卡里	Kalamkari
+417	亚洲其他、中东、非洲、拉美、大洋洲	斯里兰卡寺院壁画	Sri Lankan temple mural
+418	亚洲其他、中东、非洲、拉美、大洋洲	尼泊尔唐卡	Nepalese thangka
+419	亚洲其他、中东、非洲、拉美、大洋洲	墨西哥壁画	Mexican muralism
+420	亚洲其他、中东、非洲、拉美、大洋洲	墨西哥民间版画	Mexican folk print
+421	亚洲其他、中东、非洲、拉美、大洋洲	危地马拉民间绘画	Guatemalan folk painting
+422	亚洲其他、中东、非洲、拉美、大洋洲	秘鲁 retablo	Peruvian retablo
+423	亚洲其他、中东、非洲、拉美、大洋洲	巴西热带主义	Tropicália
+424	亚洲其他、中东、非洲、拉美、大洋洲	加勒比海报	Caribbean poster
+425	亚洲其他、中东、非洲、拉美、大洋洲	新西兰毛利木刻	Māori carving
+426	亚洲其他、中东、非洲、拉美、大洋洲	毛利koru 纹	Koru pattern
+427	亚洲其他、中东、非洲、拉美、大洋洲	太平洋岛国树皮布	Tapa cloth
+428	动画与漫画	美式超级英雄漫画	American superhero comic
+429	动画与漫画	黄金时代美漫	Golden Age comic
+430	动画与漫画	白银时代美漫	Silver Age comic
+431	动画与漫画	美漫黑色线稿	Noir comic
+432	动画与漫画	地下漫画	Underground comix
+433	动画与漫画	另类漫画	Alternative comic
+434	动画与漫画	图像小说	Graphic novel
+435	动画与漫画	法国 BD	Franco-Belgian bande dessinée
+436	动画与漫画	比利时清线派	Ligne claire
+437	动画与漫画	意大利fumetti	Italian fumetti
+438	动画与漫画	西班牙成人漫画	Spanish adult comic
+439	动画与漫画	阿根廷漫画	Argentine comic
+440	动画与漫画	巴西turbante 漫画	Brazilian comic
+441	动画与漫画	香港武侠漫画	Hong Kong martial arts comic
+442	动画与漫画	台湾漫画	Taiwanese comic
+443	动画与漫画	韩国网络条漫	Korean webtoon
+444	动画与漫画	中国国漫	Chinese manhua
+445	动画与漫画	剪纸动画	Cutout animation
+446	动画与漫画	木偶动画	Puppet animation
+447	动画与漫画	定格黏土	Claymation
+448	动画与漫画	沙动画	Sand animation
+449	动画与漫画	针幕动画	Pinscreen animation
+450	动画与漫画	玻璃画动画	Paint-on-glass animation
+451	动画与漫画	Flash 网页动画	Flash-era web animation
+452	动画与漫画	3D 动画长片	CG feature animation
+453	动画与漫画	Pixar 式	Pixar look
+454	动画与漫画	梦工厂式	DreamWorks look
+455	动画与漫画	法国 3D 动画	French CG animation
+456	动画与漫画	成人向电视动画	Adult TV animation
+457	动画与漫画	实验动画	Experimental animation
+458	动画与漫画	抽象动画	Abstract animation
+459	动画与漫画	动态图形动画	Motion graphics
+460	动画与漫画	逐帧手绘动画	Traditional frame-by-frame
+461	动画与漫画	有限动画	Limited animation
+462	动画与漫画	全动画	Full animation
+463	动画与漫画	烟雾动画	Smear frame aesthetic
+464	动画与漫画	漫画网点	Screentone manga
+465	动画与漫画	彩色少年漫	Color shōnen
+466	动画与漫画	少女漫星光眼	Shōjo sparkle eye
+467	动画与漫画	青年漫画	Seinen manga
+468	动画与漫画	搞笑漫画	Gag manga
+469	动画与漫画	四格	Yonkoma
+470	动画与漫画	同人志	Doujinshi
+471	动画与漫画	成人同人志封面	Adult doujinshi cover
+472	动画与漫画	兽人拟人	Kemono
+473	动画与漫画	Furry 插画	Furry illustration
+474	动画与漫画	机甲设定稿	Mecha design sheet
+475	动画与漫画	怪兽设定稿	Kaiju design sheet
+476	动画与漫画	角色三视图	Character turnaround sheet
+477	动画与漫画	表情表	Expression sheet
+478	动画与漫画	道具设定	Prop sheet
+479	动画与漫画	动画背景美术	Anime background art
+480	动画与漫画	美术板	Art board
+481	动画与漫画	色彩脚本	Color script
+482	动画与漫画	绘本插画	Picture book illustration
+483	动画与漫画	儿童卡通	Children's cartoon
+484	动画与漫画	教育科普动画	Educational animation
+485	动画与漫画	定格广告	Stop-motion commercial
+486	三维与游戏	写实 PBR	Photoreal PBR
+487	三维与游戏	UE5 影视级	UE5 cinematic
+488	三维与游戏	半写实	Semi-realistic
+489	三维与游戏	卡通渲染	Toon shading
+490	三维与游戏	吉卜力式 3D	Ghibli-like 3D
+491	三维与游戏	低多边形	Low poly
+492	三维与游戏	高模雕刻	High-poly sculpt
+493	三维与游戏	手绘贴图	Hand-painted texture
+494	三维与游戏	风格化 PBR	Stylized PBR
+495	三维与游戏	材质研究	Material study
+496	三维与游戏	次表面散射皮肤	SSS skin render
+497	三维与游戏	毛发渲染	Groom hair render
+498	三维与游戏	布料解算	Cloth simulation
+499	三维与游戏	流体与烟	Fluid and smoke sim
+500	三维与游戏	破坏特效	Destruction VFX
+501	三维与游戏	体积光	Volumetric lighting
+502	三维与游戏	玻璃焦散	Glass caustics
+503	三维与游戏	微缩移轴	Tilt-shift miniature
+504	三维与游戏	等距视角	Isometric view
+505	三维与游戏	体素	Voxel
+506	三维与游戏	像素 3D	Pixel 3D
+507	三维与游戏	90 年代老 CG	90s retro CG
+508	三维与游戏	PS1 低精度	PS1 low-fidelity
+509	三维与游戏	N64 模糊贴图	N64 blurry texture
+510	三维与游戏	赛璐璐 3D	Cel-shaded 3D
+511	三维与游戏	拟真军事	Milsim render
+512	三维与游戏	建筑可视化	Archviz
+513	三维与游戏	产品渲染	Product render
+514	三维与游戏	珠宝渲染	Jewelry render
+515	三维与游戏	汽车渲染	Automotive render
+516	三维与游戏	角色雕刻展示	Sculpt turntable
+517	三维与游戏	黏土渲染	Clay render
+518	三维与游戏	白模	White model
+519	三维与游戏	线框	Wireframe
+520	三维与游戏	点云	Point cloud
+521	三维与游戏	激光扫描遗产	Heritage scan
+522	三维与游戏	程序化城市	Procedural city
+523	三维与游戏	程序化地形	Procedural terrain
+524	三维与游戏	Houdini 特效	Houdini FX
+525	三维与游戏	虚拟制片	Virtual production
+526	三维与游戏	游戏 HUD	Game HUD
+527	三维与游戏	游戏 UI 图标	Game UI icon
+528	三维与游戏	美术设定集版式	Art of book layout
+529	三维与游戏	游戏封面	Game key art
+530	设计与印刷	工艺美术运动版式	Arts and Crafts layout
+531	设计与印刷	新艺术海报	Art Nouveau poster
+532	设计与印刷	维也纳分离派版式	Secession poster
+533	设计与印刷	德国青年风格版式	Jugendstil poster
+534	设计与印刷	构成主义海报	Constructivist poster
+535	设计与印刷	苏联宣传画	Soviet poster
+536	设计与印刷	中国宣传画	Chinese propaganda poster
+537	设计与印刷	古巴海报	Cuban poster
+538	设计与印刷	捷克动画海报	Czech film poster
+539	设计与印刷	瑞士国际主义	Swiss Style
+540	设计与印刷	国际主义网格	International grid
+541	设计与印刷	纽约学派	New York School design
+542	设计与印刷	波普平面	Pop graphic
+543	设计与印刷	迷幻海报	Psychedelic poster
+544	设计与印刷	反文化地下报刊	Underground press
+545	设计与印刷	朋克拼贴	Punk zine collage
+546	设计与印刷	后朋克版式	Post-punk layout
+547	设计与印刷	孟菲斯设计	Memphis design
+548	设计与印刷	后现代建筑图形	Postmodern graphic
+549	设计与印刷	粗野主义网页	Brutalist web
+550	设计与印刷	极简主义平面	Minimalist graphic
+551	设计与印刷	日式留白	Japanese whitespace
+552	设计与印刷	无印良品风	MUJI style
+553	设计与印刷	北欧极简	Scandinavian minimal
+554	设计与印刷	荷兰式网格	Dutch grid
+555	设计与印刷	瑞士书籍设计	Swiss book design
+556	设计与印刷	德国书籍装帧	German book design
+557	设计与印刷	法国书籍海报	French book poster
+558	设计与印刷	企鹅平装书	Penguin paperback
+559	设计与印刷	唱片封套	Album cover
+560	设计与印刷	爵士唱片封套	Jazz sleeve
+561	设计与印刷	黑胶 gatefold	Gatefold sleeve
+562	设计与印刷	CD 小册子	CD booklet
+563	设计与印刷	电影片头	Title sequence
+564	设计与印刷	Saul Bass 式	Saul Bass style
+565	设计与印刷	电视包装	Broadcast package
+566	设计与印刷	运动图形包装	Sports broadcast graphics
+567	设计与印刷	信息图表	Infographic
+568	设计与印刷	数据可视化	Data visualization
+569	设计与印刷	地图设计	Cartographic design
+570	设计与印刷	技术插图	Technical illustration
+571	设计与印刷	说明书版式	Manual layout
+572	设计与印刷	包装设计	Packaging design
+573	设计与印刷	食品包装	Food packaging
+574	设计与印刷	化妆品包装	Cosmetics packaging
+575	设计与印刷	酒标设计	Wine label
+576	设计与印刷	标志设计	Logo design
+577	设计与印刷	VI 手册	Identity manual
+578	设计与印刷	字体样张	Type specimen
+579	设计与印刷	展示字体	Display typeface
+580	设计与印刷	手写字体	Hand-lettering
+581	设计与印刷	涂鸦字体	Graffiti lettering
+582	设计与印刷	书法字体	Calligraphic type
+583	设计与印刷	像素字体	Pixel type
+584	设计与印刷	等宽终端	Monospace terminal
+585	设计与印刷	拟物 UI	Skeuomorphic UI
+586	设计与印刷	扁平 UI	Flat UI
+587	设计与印刷	材质设计	Material Design
+588	设计与印刷	玻璃拟态	Glassmorphism
+589	设计与印刷	新拟态	Neumorphism
+590	设计与印刷	暗色科技 UI	Dark tech UI
+591	设计与印刷	拟物游戏 HUD	Diegetic HUD
+592	设计与印刷	像素 UI	Pixel UI
+593	设计与印刷	ASCII 终端	ASCII art
+594	设计与印刷	ANSI BBS 艺术	ANSI art
+595	设计与印刷	酸性设计	Acid graphic
+596	设计与印刷	反设计	Anti-design
+597	设计与印刷	蒸汽波平面	Vaporwave graphic
+598	设计与印刷	Y2K 平面	Y2K graphic
+599	设计与印刷	千禧年科技蓝	Millennium tech blue
+600	摄影	直接摄影	Straight photography
+601	摄影	f/64 小组	Group f/64
+602	摄影	新地形摄影	New Topographics
+603	摄影	新客观主义摄影	New Objectivity photography
+604	摄影	决定性瞬间	Decisive moment
+605	摄影	街头摄影	Street photography
+606	摄影	纪实摄影	Documentary photography
+607	摄影	新闻摄影	Photojournalism
+608	摄影	战地摄影	War photography
+609	摄影	社会纪实	Social documentary
+610	摄影	肖像棚拍	Studio portrait
+611	摄影	环境肖像	Environmental portrait
+612	摄影	时尚大片	Fashion editorial
+613	摄影	高级定制大片	Couture editorial
+614	摄影	美妆摄影	Beauty photography
+615	摄影	产品摄影	Product photography
+616	摄影	静物摄影	Still life photography
+617	摄影	美食摄影	Food photography
+618	摄影	建筑摄影	Architectural photography
+619	摄影	室内摄影	Interior photography
+620	摄影	风光摄影	Landscape photography
+621	摄影	大画幅风光	Large format landscape
+622	摄影	航拍	Aerial photography
+623	摄影	水下摄影	Underwater photography
+624	摄影	野生动物	Wildlife photography
+625	摄影	微距	Macro photography
+626	摄影	天文摄影	Astrophotography
+627	摄影	显微摄影	Microphotography
+628	摄影	体育摄影	Sports photography
+629	摄影	舞台摄影	Stage photography
+630	摄影	演唱会摄影	Concert photography
+631	摄影	夜景长曝	Long exposure night
+632	摄影	光绘	Light painting
+633	摄影	红外摄影	Infrared photography
+634	摄影	蓝晒	Cyanotype
+635	摄影	湿版火棉胶	Wet plate collodion
+636	摄影	银版	Daguerreotype
+637	摄影	盐纸印相	Salt print
+638	摄影	铂金印相	Platinum print
+639	摄影	明胶银盐	Gelatin silver print
+640	摄影	珂罗版	Collotype
+641	摄影	照相凹版	Photogravure
+642	摄影	宝丽来	Polaroid
+643	摄影	玩具相机	Lomography
+644	摄影	胶片颗粒	Film grain
+645	摄影	过期胶卷	Expired film
+646	摄影	中画幅数码	Medium format digital
+647	摄影	手机摄影	Mobile photography
+648	摄影	自拍文化	Selfie aesthetic
+649	摄影	证件照	ID portrait
+650	摄影	全家福	Family portrait
+651	电影	德国表现主义	German Expressionism
+652	电影	苏联蒙太奇	Soviet montage
+653	电影	法国诗意现实主义	French poetic realism
+654	电影	意大利新现实主义	Italian Neorealism
+655	电影	黑色电影	Film noir
+656	电影	霓虹黑色	Neo-noir
+657	电影	法国新浪潮	French New Wave
+658	电影	新德国电影	New German Cinema
+659	电影	道格玛 95	Dogme 95
+660	电影	意大利西部片	Spaghetti Western
+661	电影	Giallo	Giallo
+662	电影	铅黄恐怖	Giallo horror
+663	电影	砍杀片	Slasher
+664	电影	怪兽片	Kaiju film
+665	电影	特摄美学	Tokusatsu aesthetic
+666	电影	武侠片	Wuxia film
+667	电影	邵氏色彩	Shaw Brothers color
+668	电影	台湾新电影	Taiwan New Cinema
+669	电影	日本家庭剧	Japanese home drama
+670	电影	日式小清新	Japanese airy
+671	电影	黑泽明式	Kurosawa composition
+672	电影	小津式低机位	Ozu low angle
+673	电影	王家卫式	Wong Kar-wai
+674	电影	侯孝贤长镜头	Hou Hsiao-hsien long take
+675	电影	塔可夫斯基式	Tarkovsky
+676	电影	韦斯·安德森对称	Wes Anderson symmetry
+677	电影	芬奇式冷调	Fincher cold palette
+678	电影	诺兰式写实	Nolan realism
+679	电影	维伦纽瓦式巨物	Villeneuve monumentalism
+680	电影	青橙色调	Teal and orange
+681	电影	墨西哥黄	Mexican yellow
+682	电影	漂白旁路	Bleach bypass
+683	电影	霓虹赛博	Neon cyber
+684	电影	模型特效	Practical miniature
+685	电影	定格特效	Stop-motion VFX
+686	电影	胶片颗粒电影感	Film-emulation look
+687	电影	宽银幕 2.39	Anamorphic 2.39
+688	电影	IMAX 大画幅	IMAX large format
+689	电影	手持纪录片	Handheld documentary
+690	电影	监控视角	CCTV perspective
+691	电影	伪纪录片	Mockumentary
+692	网络美学与亚文化	赛博朋克	Cyberpunk
+693	网络美学与亚文化	蒸汽朋克	Steampunk
+694	网络美学与亚文化	柴油朋克	Dieselpunk
+695	网络美学与亚文化	生物朋克	Biopunk
+696	网络美学与亚文化	太阳朋克	Solarpunk
+697	网络美学与亚文化	废土朋克	Wasteland punk
+698	网络美学与亚文化	纳米朋克	Nanopunk
+699	网络美学与亚文化	丝绸朋克	Silkpunk
+700	网络美学与亚文化	神话朋克	Mythpunk
+701	网络美学与亚文化	海洋朋克	Oceanpunk
+702	网络美学与亚文化	石朋克	Stonepunk
+703	网络美学与亚文化	发条朋克	Clockpunk
+704	网络美学与亚文化	沙漠朋克	Desertpunk
+705	网络美学与亚文化	雨林朋克	Junglepunk
+706	网络美学与亚文化	非洲未来主义	Afrofuturism
+707	网络美学与亚文化	亚洲未来主义	Asian futurism
+708	网络美学与亚文化	墨西哥未来主义	Chicano futurism
+709	网络美学与亚文化	怪核	Weirdcore
+710	网络美学与亚文化	后室阈限	Liminal space
+711	网络美学与亚文化	池核	Poolrooms
+712	网络美学与亚文化	梦核	Dreamcore
+713	网络美学与亚文化	怪诞核	Weirdcore variant
+714	网络美学与亚文化	创伤核	Traumacore
+715	网络美学与亚文化	天使核	Angelcore
+716	网络美学与亚文化	精灵核	Fairycore
+717	网络美学与亚文化	哥布林核	Goblincore
+718	网络美学与亚文化	田园核	Cottagecore
+719	网络美学与亚文化	祖母核	Grandmacore
+720	网络美学与亚文化	公主核	Princesscore
+721	网络美学与亚文化	芭比核	Barbiecore
+722	网络美学与亚文化	洁净女孩	Clean girl
+723	网络美学与亚文化	暗黑学院	Dark academia
+724	网络美学与亚文化	田园学院	Light academia
+725	网络美学与亚文化	哥特亚文化	Goth
+726	网络美学与亚文化	浪漫哥特	Romantic goth
+727	网络美学与亚文化	赛博哥特	Cyber goth
+728	网络美学与亚文化	维多利亚哥特	Victorian goth
+729	网络美学与亚文化	黑金属视觉	Black metal
+730	网络美学与亚文化	死亡金属视觉	Death metal
+731	网络美学与亚文化	朋克视觉	Punk
+732	网络美学与亚文化	情绪硬核	Emo
+733	网络美学与亚文化	锐舞文化	Rave culture
+734	网络美学与亚文化	嘻哈视觉	Hip-hop visual
+735	网络美学与亚文化	滑板文化	Skate culture
+736	网络美学与亚文化	冲浪文化	Surf culture
+737	网络美学与亚文化	机车文化	Biker culture
+738	网络美学与亚文化	洛丽塔	Lolita
+739	网络美学与亚文化	哥特洛丽塔	Gothic lolita
+740	网络美学与亚文化	地雷系	Jirai kei
+741	网络美学与亚文化	量产型	Ryousangata
+742	网络美学与亚文化	病娇视觉	Yandere visual
+743	网络美学与亚文化	精神猎奇	Menhera
+744	网络美学与亚文化	肉体恐怖	Body horror
+745	网络美学与亚文化	模拟恐怖	Analog horror
+746	网络美学与亚文化	后室伪录像	Found footage horror
+747	网络美学与亚文化	都市传说插画	Urban legend illustration
+748	网络美学与亚文化	军武美学	Milsim
+749	网络美学与亚文化	战术装备风	Tactical gear aesthetic
+750	网络美学与亚文化	机能风	Techwear
+751	网络美学与亚文化	露营风	Gorpcore
+752	网络美学与亚文化	蒸汽波	Vaporwave
+753	网络美学与亚文化	合成器浪潮	Synthwave
+754	网络美学与亚文化	未来放克	Future funk
+755	网络美学与亚文化	海朋克	Seapunk
+756	网络美学与亚文化	Frutiger Aero	Frutiger Aero
+757	网络美学与亚文化	Frutiger Metro	Frutiger Metro
+758	网络美学与亚文化	扁平化 Y2K	Frutiger Eco
+759	网络美学与亚文化	卡通核	Cartooncore
+760	网络美学与亚文化	像素核	Pixelcore
+761	网络美学与亚文化	极简核	Minimalcore
+762	网络美学与亚文化	丑萌	Ugly-cute
+763	网络美学与亚文化	怪趣插画	Quirky illustration
+764	手绘媒材与工艺	蛋彩	Tempera
+765	手绘媒材与工艺	湿壁画	Fresco
+766	手绘媒材与工艺	干壁画	Secco
+767	手绘媒材与工艺	油画厚涂	Impasto
+768	手绘媒材与工艺	透明罩染	Glazing
+769	手绘媒材与工艺	丙烯	Acrylic
+770	手绘媒材与工艺	水彩	Watercolor
+771	手绘媒材与工艺	水粉	Gouache
+772	手绘媒材与工艺	水墨	Ink wash
+773	手绘媒材与工艺	彩墨	Color ink
+774	手绘媒材与工艺	色粉	Pastel
+775	手绘媒材与工艺	油性粉彩	Oil pastel
+776	手绘媒材与工艺	蜡笔	Crayon
+777	手绘媒材与工艺	彩色铅笔	Colored pencil
+778	手绘媒材与工艺	石墨铅笔	Graphite
+779	手绘媒材与工艺	炭笔	Charcoal
+780	手绘媒材与工艺	银针笔	Silverpoint
+781	手绘媒材与工艺	钢笔淡彩	Pen and wash
+782	手绘媒材与工艺	针管笔	Fineliner
+783	手绘媒材与工艺	圆珠笔	Ballpoint
+784	手绘媒材与工艺	马克笔	Marker
+785	手绘媒材与工艺	喷枪	Airbrush
+786	手绘媒材与工艺	喷漆模版	Stencil spray
+787	手绘媒材与工艺	版画木刻	Woodcut
+788	手绘媒材与工艺	铜版蚀刻	Etching
+789	手绘媒材与工艺	铜版干刻	Drypoint
+790	手绘媒材与工艺	石版画	Lithograph
+791	手绘媒材与工艺	丝网印刷	Screenprint
+792	手绘媒材与工艺	单版画	Monotype
+793	手绘媒材与工艺	麻胶版画	Linocut
+794	手绘媒材与工艺	纸浆画	Paper pulp art
+795	手绘媒材与工艺	剪贴簿	Scrapbook
+796	手绘媒材与工艺	手工纸	Handmade paper
+797	手绘媒材与工艺	折纸	Origami
+798	手绘媒材与工艺	纸雕	Paper sculpture
+799	手绘媒材与工艺	立体书	Pop-up book
+800	手绘媒材与工艺	马赛克	Mosaic
+801	手绘媒材与工艺	彩绘玻璃	Stained glass
+802	手绘媒材与工艺	金箔画	Gold leaf
+803	手绘媒材与工艺	掐丝珐琅	Cloisonné enamel
+804	手绘媒材与工艺	陶瓷釉下彩	Underglaze
+805	手绘媒材与工艺	陶艺拉坯	Wheel-thrown ceramic
+806	手绘媒材与工艺	泥塑	Clay sculpture
+807	手绘媒材与工艺	羊毛毡	Needle felt
+808	手绘媒材与工艺	十字绣	Cross-stitch
+809	手绘媒材与工艺	编织	Knitting
+810	手绘媒材与工艺	钩针	Crochet
+811	手绘媒材与工艺	蕾丝	Lace
+812	手绘媒材与工艺	皮革工艺	Leathercraft
+813	手绘媒材与工艺	木刻浮雕	Wood relief
+814	手绘媒材与工艺	金属錾刻	Repoussé
+815	手绘媒材与工艺	沙画	Sand art
+816	手绘媒材与工艺	咖啡渍	Coffee stain
+817	手绘媒材与工艺	盐与冰	Salt and ice texture
+818	实验与抽象	抽象表现	Abstract expression
+819	实验与抽象	几何抽象	Geometric abstraction
+820	实验与抽象	单色画	Monochrome
+821	实验与抽象	色域	Color field
+822	实验与抽象	硬边	Hard edge
+823	实验与抽象	极简构成	Minimal composition
+824	实验与抽象	欧普视错觉	Optical illusion
+825	实验与抽象	动力构成	Kinetic composition
+826	实验与抽象	光艺术	Light art
+827	实验与抽象	分形艺术	Fractal
+828	实验与抽象	参数化形态	Parametric form
+829	实验与抽象	数据雕塑	Data sculpture
+830	实验与抽象	声音可视化	Sound visualization
+831	实验与抽象	故障艺术	Glitch art
+832	实验与抽象	像素拉伸	Pixel sorting
+833	实验与抽象	扫描仪艺术	Scanner art
+834	实验与抽象	复印机艺术	Photocopy art
+835	实验与抽象	液态金属	Liquid metal
+836	实验与抽象	流体抽象	Fluid abstraction
+837	实验与抽象	烟雾抽象	Smoke abstraction
+838	实验与抽象	显微抽象	Microscopic abstraction
+839	实验与抽象	拓扑图形	Topological graphic
+840	实验与抽象	元胞自动机	Cellular automaton
+841	实验与抽象	神经网络图像	Neural network imagery
+842	实验与抽象	AI 超现实	AI surrealism
+843	实验与抽象	文本生成图像	Text-to-image aesthetic
+844	实验与抽象	ASCII 艺术	ASCII art
+845	实验与抽象	现成品	Readymade
+846	实验与抽象	观念文本	Conceptual text art
+847	实验与抽象	制图学抽象	Cartographic abstraction

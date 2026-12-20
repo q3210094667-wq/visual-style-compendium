@@ -1,0 +1,42 @@
+# ── 构建产物（由脚本生成，不入库） ──
+画册_*.docx
+画册_*.pdf
+画册_*.epub
+plates_web/
+_trial.pdf
+build/
+
+# ── 原始成图（1.38 GB，随 Release 附件发布） ──
+画风成图/
+画风成图_v1/
+画风成图_台账.csv
+
+# ── 过程文件 ──
+_候选*/
+_批*/
+_审图/
+_bak_tsv/
+_epub_build/
+_extract/
+_repro/
+_t24/
+_t25/
+_v*/
+校样_新口径/
+*.log
+_build_log.txt
+
+# ── Python ──
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ── 系统 ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── 临时 ──
+*.tmp
+~$*

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 阅读说明与下载 / Documentation and downloads
+    url: https://github.com/q3210094667-wq/visual-style-compendium/releases
+    about: PDF / EPUB 成品在 Release 页；排版与重建方法见 README。
+  - name: 贡献指南 / Contributing guide
+    url: https://github.com/q3210094667-wq/visual-style-compendium/blob/main/CONTRIBUTING.md
+    about: 补图、新条目、译名讨论请先读这份。

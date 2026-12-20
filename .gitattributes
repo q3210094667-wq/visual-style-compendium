@@ -1,0 +1,23 @@
+# 默认：文本自动换行处理，图片按二进制
+* text=auto
+# 文本文件统一 LF，避免跨平台混行
+*.py   text eol=lf
+*.md   text eol=lf
+*.tsv  text eol=lf
+*.json text eol=lf
+*.yml  text eol=lf
+*.cff  text eol=lf
+*.ps1  text eol=crlf
+# 图版与封面走 Git LFS（体积大、不可合并）
+*.jpg  filter=lfs diff=lfs merge=lfs -text
+*.png  filter=lfs diff=lfs merge=lfs -text
+# 二进制文档
+*.docx binary
+*.pdf  binary
+*.epub binary
+# 让 GitHub 识别统计
+*.tsv  linguist-language=TSV
+*.py   linguist-detectable=true
+plates/*.jpg filter=lfs diff=lfs merge=lfs -text
+cover/*.jpg filter=lfs diff=lfs merge=lfs -text
+cover/*.png filter=lfs diff=lfs merge=lfs -text
