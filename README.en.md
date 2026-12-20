@@ -26,20 +26,21 @@ The back matter adds twenty-four short stories behind specific styles, a master 
 
 ## Downloads
 
-| File | Notes | Size |
+| Release asset | Notes | Size |
 | --- | --- | --- |
-| `画册_画风图鉴_编年体.pdf` | A4 edition, 380 pp., 870 bookmarks, 4,346 internal links | 81.6 MB |
-| `画册_画风图鉴_编年体_压缩版.pdf` | Same layout, plates downsampled to 420 px | 29.2 MB |
-| `画册_画风图鉴.epub` | EPUB 3 reflowable, 847 embedded plates | 37.4 MB |
-| `画册_画风图鉴_编年体.docx` | Word source file (editable) | 88 MB |
-| `画风成图.zip` | 847 plates at 1216 × 832 PNG | 1.38 GB |
+| `vsc-v1.0-A4.pdf` | A4 edition, 380 pp., 870 bookmarks, 4,346 internal links | 86 MB |
+| `vsc-v1.0-A4-lite.pdf` | Same layout, plates downsampled to 420 px | 31 MB |
+| `vsc-v1.0.epub` | EPUB 3 reflowable, 847 embedded plates | 39 MB |
+| `vsc-v1.0-source.docx` | Word source file (editable) | 92 MB |
+| `vsc-v1.0-source-lite.docx` | Light source file | 24 MB |
+| `vsc-v1.0-plates-1216x832.zip` | 847 plates at 1216 × 832 PNG | 1.38 GB |
 
 All binaries ship as **release assets**, not in Git history — cloning the repository gives you the sources and the layout plates only.
 
 ## Repository layout
 
 ```
-├─ 释文_01..11.tsv          entry data (18 fields, UTF-8)
+├─ 释文_01..11.tsv          entry data (18 fields, UTF-8; groups 6 and 10 split into 06b / 10a / 10b)
 ├─ _条目清单.tsv             index of 847 entries: number, group, Chinese/English title
 ├─ 页码.json                page-number baseline from the last build (rewritten by _loc2.py)
 ├─ 提示词与参数.tsv          prompts, negative prompts, base model, sampling parameters
