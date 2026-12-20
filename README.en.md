@@ -58,6 +58,7 @@ All binaries ship as **release assets**, not in Git history — cloning the repo
 ├─ 跑图守护.py / 批量出图_画风.py          batch image generation (bring your own ComfyUI)
 ├─ README.md / README.en.md Chinese / English documentation
 ├─ LICENSE.md               CC BY-NC-SA 4.0 for content, MIT for code
+├─ 制作规范.md               production spec: layout, generation, QA, build order, pitfalls
 └─ 勘误模板.md               errata submission template
 ```
 

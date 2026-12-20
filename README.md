@@ -60,6 +60,7 @@
 ├─ LICENSE.md               内容 CC BY-NC-SA 4.0 + 代码 MIT
 ├─ CHANGELOG.md             版本记录
 ├─ CITATION.cff             引用信息
+├─ 制作规范.md               编书与出图规范、构建流程、质检清单、踩坑记录
 └─ 勘误模板.md               提交勘误所需字段
 ```
 
